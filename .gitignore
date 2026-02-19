@@ -1,0 +1,9 @@
+#Entorns virtuals
+venv/
+#Vars d'entorn
+.env
+#fitxers temporals de python
+__pycache__/
+*.pyc
+#BD local
+*.db
